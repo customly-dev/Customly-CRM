@@ -4,6 +4,10 @@
 
 <p align="center">English and Arabic · phone and computer · free during the beta</p>
 
+https://github.com/user-attachments/assets/73f2d92b-eb5b-491c-a9bc-5439b2dd80ad
+
+<p align="center"><sub>A tour in 92 seconds, with sound. All names and numbers in the video are made up.</sub></p>
+
 <p align="center"><a href="mailto:customly.dev@gmail.com?subject=Customly%20beta">Ask for a place in the beta</a> · <a href="../../issues/new/choose">Send an idea or a problem</a> · <a href="#بالعربية">بالعربية</a></p>
 
 ![The dashboard](images/dashboard.jpg)
