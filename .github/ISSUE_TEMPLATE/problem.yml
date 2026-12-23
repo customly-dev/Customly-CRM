@@ -1,0 +1,22 @@
+name: Problem · مشكلة
+description: Something does not work or is hard to understand
+title: "Problem: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. Please leave out customers' names, phone numbers and passwords. A security hole? Email customly.dev@gmail.com instead. · هذه الصفحة علنية، فلا تكتب بيانات عملاء أو كلمات مرور."
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened? · ماذا فعلت وماذا حدث؟
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect? · ماذا كنت تتوقع؟
+  - type: input
+    id: device
+    attributes:
+      label: Phone or computer, and which browser · الجهاز والمتصفح

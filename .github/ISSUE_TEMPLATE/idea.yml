@@ -1,0 +1,19 @@
+name: Idea · فكرة
+description: Something you wish Customly did
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. Please leave out customers' names, phone numbers and passwords. · هذه الصفحة علنية، فلا تكتب بيانات عملاء أو كلمات مرور."
+  - type: input
+    id: business
+    attributes:
+      label: Your kind of business · نوع نشاطك
+      placeholder: A clinic, an agency, a shop...
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help you, and when would you use it? · ما الذي يفيدك ومتى تستخدمه؟
+    validations:
+      required: true
